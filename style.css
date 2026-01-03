@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    position: sticky;
+    top: 0;
+    background-color: black;
+    border: 2px solid black;
+    
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 40px;
+}
+
+.sub-nav {
+    background-color: aliceblue;
+    text-align: center;
+    padding: 12px;
+}
+.sub-nav span {
+    color: blue;
+}
+.hero {
+    text-align: center;
+    padding-top: 40px;
+}
+.hero-h1 {
+    margin-bottom: 30px;
+}
+
+.link {
+    margin-top: 50px; 
+}
+
+.link a {
+ margin: 10px;
+}
+
+.second {
+    background-color: black;
+    color: white;
+    height: 60vh;
+    text-align: center;
+    padding-bottom: 40;
+}
+
+.second h1 {
+    margin-bottom: 6px;
+}
+
+.second h5 {
+    margin-bottom: 10px;
+}
+
+.main {
+    display: flex;
+    margin: 10px;
+}
+
+.box {
+    width: 800px;
+    background-color: black;
+    color: white;
+    margin: 6px;
+    text-align: center;
+    padding-top: 16px;
+}
+
+.box img {
+    width: 600;
+}
+
+.outer {
+    display: flex;
+    padding-top: 12px;
+    
+}
+.box2 {
+    text-align: center;
+    padding-top: 12px;
+    margin: 6px;
+}
+
+.box2 img {
+    width: 610px;
+}
+
+.box3 {
+    text-align: center;
+    padding-top: 12px;
+    margin: 6px;
+}
+
+.box3 img {
+    width: 610px;   
+}
+/**ipad **/
+.ipad {
+    background-color: aliceblue;
+    display: flex;
+}
+
+.first {
+    width: 50%;
+    padding: 15px;
+}
+
+.ipad-text {
+    padding-top: 2%;
+    text-align: center;
+    width: 50%;
+}
+
+.cool {
+    margin-top: 12px;
+}
+
+.cool button {
+    border: 2px solid gray;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+/** footer **/
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 30px;
+    height: 480px;
+}
+
+.main-footer {
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.footer ul li {
+    margin: 10px;
+}
+
+.footer-text {
+    margin-top: 70px;
+}
+
+.footer-text p {
+    margin-left: 80px;
+}
+
+.footer-nav {
+    
+    padding: 20px;
+}
+
+.footer-nav ul {
+    list-style: none;
+}
+
+.footer-nav ul li {
+    display: inline;
+    margin-left: 50px;
+}
